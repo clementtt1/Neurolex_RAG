@@ -1,0 +1,20 @@
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Fichiers générés par Python et pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Documents bruts du corpus (retéléchargés par download.py, voir sources.csv)
+data/raw/
+
+# Ancienne base Chroma (plus utilisée)
+data/chroma/
+
+# Variables d'environnement et fichiers de l'éditeur
+.env
+.vscode/
+.idea/
+.DS_Store

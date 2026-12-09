@@ -1,0 +1,14 @@
+pdfplumber
+trafilatura
+python-docx
+numpy
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+httpx
+streamlit
+requests
+pandas
+plotly
+pytest
