@@ -1,0 +1,996 @@
+    <!doctype html>
+<html lang="fr-FR">
+<head><meta charset="UTF-8"/><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+    
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="pingback" href="https://www.leclubdesjuristes.com/xmlrpc.php"/>
+    <link rel="manifest" href="https://progressier.app/Fu1LkmvafMRBAgDUhr8P/progressier.json"/>
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO Premium plugin v28.6 (Yoast SEO v28.6) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->
+	<title>Agriculture et changement climatique : l’impossible transition ? - Le Club des Juristes</title>
+<link data-rocket-prefetch href="https://progressier.app" rel="dns-prefetch"><link rel="preload" data-rocket-preload as="image" imagesrcset="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-375x234.375-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-750x468.75-c-default.webp 2x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-1125x703.125-c-default.webp 3x" media="(max-width: 992px)" fetchpriority="high"><link rel="preload" data-rocket-preload as="image" imagesrcset="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-805x510-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-1610x1020-c-default.webp 2x" media="(min-width: 992.1px) and " fetchpriority="high"><link rel="preload" data-rocket-preload as="image" href="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-805x510-c-default.jpg" media="(min-width: 992.1px)" fetchpriority="high">
+	<meta name="description" content="Un rapport du Haut Conseil pour le Climat (HCC) souligne la nécessité d&#039;une transformation majeure du secteur agricole pour faire face aux défis climatiques mais aussi à la faiblesse des revenus, à la concurrence déloyale et aux contraintes administratives croissantes." />
+	<link rel="canonical" href="https://www.leclubdesjuristes.com/societe/planete/agriculture-et-changement-climatique-limpossible-transition-4763/" />
+	<meta property="og:locale" content="fr_FR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Agriculture et changement climatique : l’impossible transition ? - Le Club des Juristes" />
+	<meta property="og:description" content="Un rapport du Haut Conseil pour le Climat (HCC) souligne la nécessité d&#039;une transformation majeure du secteur agricole pour faire face aux défis climatiques mais aussi à la faiblesse des revenus, à la concurrence déloyale et aux contraintes administratives croissantes." />
+	<meta property="og:url" content="https://www.leclubdesjuristes.com/societe/planete/agriculture-et-changement-climatique-limpossible-transition-4763/" />
+	<meta property="og:site_name" content="Le Club des Juristes" />
+	<meta property="article:published_time" content="2024-02-12T10:44:05+00:00" />
+	<meta property="article:modified_time" content="2024-02-12T10:44:10+00:00" />
+	<meta property="og:image" content="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled.jpg" />
+	<meta property="og:image:width" content="2560" />
+	<meta property="og:image:height" content="1706" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Marta Torre-Schaub" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Écrit par" />
+	<meta name="twitter:data1" content="Marta Torre-Schaub" />
+	<meta name="twitter:label2" content="Durée de lecture estimée" />
+	<meta name="twitter:data2" content="7 minutes" />
+	<meta name="twitter:label3" content="Written by" />
+	<meta name="twitter:data3" content="Marta Torre-Schaub" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#article","isPartOf":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/"},"author":[{"@id":"https:\/\/www.leclubdesjuristes.com\/#\/schema\/person\/179f92f1c41856946a79b2dd6a9064d8"}],"headline":"Agriculture et changement climatique : l’impossible transition ?","datePublished":"2024-02-12T10:44:05+00:00","dateModified":"2024-02-12T10:44:10+00:00","mainEntityOfPage":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/"},"wordCount":1348,"image":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#primaryimage"},"thumbnailUrl":"https:\/\/www.leclubdesjuristes.com\/wp-content\/uploads\/2024\/02\/shutterstock_2067199088-scaled.jpg","articleSection":["Droit et justice","Planète"],"inLanguage":"fr-FR","copyrightYear":"2024","copyrightHolder":{"@id":"https:\/\/www.leclubdesjuristes.com\/#organization"}},{"@type":"WebPage","@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/","url":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/","name":"Agriculture et changement climatique : l’impossible transition ? - Le Club des Juristes","isPartOf":{"@id":"https:\/\/www.leclubdesjuristes.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#primaryimage"},"image":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#primaryimage"},"thumbnailUrl":"https:\/\/www.leclubdesjuristes.com\/wp-content\/uploads\/2024\/02\/shutterstock_2067199088-scaled.jpg","datePublished":"2024-02-12T10:44:05+00:00","dateModified":"2024-02-12T10:44:10+00:00","author":{"@id":"https:\/\/www.leclubdesjuristes.com\/#\/schema\/person\/179f92f1c41856946a79b2dd6a9064d8"},"description":"Un rapport du Haut Conseil pour le Climat (HCC) souligne la nécessité d'une transformation majeure du secteur agricole pour faire face aux défis climatiques mais aussi à la faiblesse des revenus, à la concurrence déloyale et aux contraintes administratives croissantes.","breadcrumb":{"@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#breadcrumb"},"inLanguage":"fr-FR","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/"]}]},{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#primaryimage","url":"https:\/\/www.leclubdesjuristes.com\/wp-content\/uploads\/2024\/02\/shutterstock_2067199088-scaled.jpg","contentUrl":"https:\/\/www.leclubdesjuristes.com\/wp-content\/uploads\/2024\/02\/shutterstock_2067199088-scaled.jpg","width":2560,"height":1706},{"@type":"BreadcrumbList","@id":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/agriculture-et-changement-climatique-limpossible-transition-4763\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https:\/\/www.leclubdesjuristes.com\/"},{"@type":"ListItem","position":2,"name":"Société","item":"https:\/\/www.leclubdesjuristes.com\/societe\/"},{"@type":"ListItem","position":3,"name":"Planète","item":"https:\/\/www.leclubdesjuristes.com\/societe\/planete\/"},{"@type":"ListItem","position":4,"name":"Agriculture et changement climatique : l’impossible transition ?"}]},{"@type":"WebSite","@id":"https:\/\/www.leclubdesjuristes.com\/#website","url":"https:\/\/www.leclubdesjuristes.com\/","name":"Le Club des Juristes","description":"L&#039;actualité sous le prisme du droit","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.leclubdesjuristes.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fr-FR"},{"@type":"Person","@id":"https:\/\/www.leclubdesjuristes.com\/#\/schema\/person\/179f92f1c41856946a79b2dd6a9064d8","name":"Marta Torre-Schaub","image":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/secure.gravatar.com\/avatar\/c518beb847ff1b8234955e4f4e9a7c7a484121d0b07176bd3caf3b493a2a1be3?s=96&d=mm&r=g37a44076c52c8c4ca5212840e56c0091","url":"https:\/\/secure.gravatar.com\/avatar\/c518beb847ff1b8234955e4f4e9a7c7a484121d0b07176bd3caf3b493a2a1be3?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/c518beb847ff1b8234955e4f4e9a7c7a484121d0b07176bd3caf3b493a2a1be3?s=96&d=mm&r=g","caption":"Marta Torre-Schaub"},"url":"https:\/\/www.leclubdesjuristes.com\/auteurs\/martatorreschaub\/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel='dns-prefetch' href='//tarteaucitron.io' />
+<link rel='dns-prefetch' href='//progressier.app' />
+
+<link rel="alternate" type="application/rss+xml" title="Le Club des Juristes &raquo; Flux" href="https://www.leclubdesjuristes.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Le Club des Juristes &raquo; Flux des commentaires" href="https://www.leclubdesjuristes.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.leclubdesjuristes.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.leclubdesjuristes.com%2Fsociete%2Fplanete%2Fagriculture-et-changement-climatique-limpossible-transition-4763%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.leclubdesjuristes.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.leclubdesjuristes.com%2Fsociete%2Fplanete%2Fagriculture-et-changement-climatique-limpossible-transition-4763%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.leclubdesjuristes.com/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://www.leclubdesjuristes.com/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='style-css' href='https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/dist/style.css?ver=23c2c5728e38925e07588751b69c73c7' media='all' />
+<link rel='stylesheet' id='glossary-hint-css' href='https://www.leclubdesjuristes.com/wp-content/plugins/glossary-by-codeat-premium/assets/css/css-pro/tooltip-book.css?ver=2.3.17' media='all' />
+<script type="text/rocketlazyloadscript" data-wp-strategy="defer" defer id="tarteaucitron-js" data-rocket-src="https://tarteaucitron.io/load.js?domain=www.leclubdesjuristes.com&#038;uuid=d0d2f50e772bb8c131903b05e49abbfc7997569d&#038;ver=1.0.0"></script>
+<script id="cdj-js-js" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/dist/script.js?ver=504193ca9f6a2cd0d960a4b1639e7a9c" data-rocket-defer defer></script>
+<link rel="https://api.w.org/" href="https://www.leclubdesjuristes.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.leclubdesjuristes.com/wp-json/wp/v2/posts/4763" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.leclubdesjuristes.com/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://www.leclubdesjuristes.com/?p=4763' />
+<link rel="icon" href="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/cropped-favicon-cdj-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/cropped-favicon-cdj-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/cropped-favicon-cdj-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/cropped-favicon-cdj-270x270.png" />
+<style id="wp-custom-css">
+@media (max-width: 1099.98px) {
+    .section-posts .article-section-col .layout-2 {
+        border-bottom: none !important;
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+    }
+	
+	section#main_section_home .article {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+}
+	
+	section#main_section_home .article.main {
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+	
+.section-posts {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+	
+.article.border-bottom {
+    margin-bottom: 1rem;
+}
+	
+.section-most-read, .section-tiktok {
+    margin: 1rem 0;
+}
+
+ section#main_section_home .article.main .content {
+    padding-right: 0;
+}
+
+ .article_stacked .read-also {
+        margin: 1rem 0 0;
+	 padding: 0 0 0;
+    }
+	
+.article_stacked .read-also .posts-selection ul li a {
+    font: 400 .875rem / 0.25rem DM Serif Display, serif;
+	padding-bottom: 0.5rem;
+}
+
+.article_stacked .read-also .posts-selection ul li {
+    padding-bottom: 0.5rem;
+}
+
+}
+
+@media (max-width: 600px) {
+    .container-xxl.container-tight, .page-template-default .container-xxl, .post-template-default .container-xxl {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+	
+	    .right_col .most-read .selection {
+        margin-right: -1rem;
+        margin-left: -1rem;
+        padding: 1rem 0 0 1rem;
+    }
+}
+
+
+.series--cover {
+	background-color: #1a0074;
+}
+
+.series-thumbnail-cover img {
+	filter: blur(40px);
+}
+
+.post-type--series {
+    z-index: 1;
+}
+
+@media (max-width: 1099.98px) {
+	.series--cover {
+		margin-top : 0;
+    }
+}
+
+@media (max-width: 1099.98px) {
+	.post-type--series {
+		background-color: #f9f9f9;
+    }
+}
+
+</style>
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>            <style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion"></style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle"></style>
+</noscript>
+<script type="application/javascript">const rocket_pairs = []; const rocket_excluded_pairs = [];</script><meta name="generator" content="WP Rocket 3.23.4" data-wpr-features="wpr_lazyload_css_bg_img wpr_delay_js wpr_defer_js wpr_lazyload_images wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_cdn wpr_preload_links wpr_desktop" /></head>
+
+<body class="wp-singular post-template-default single single-post postid-4763 single-format-standard wp-theme-cdj-theme">
+
+    <a class="skip-link screen-reader-text" href="#content">Aller au contenu</a>
+    
+    <header  class="header" id="header" role="banner">
+                    <div  class="wrapper container-xxl" id="hdr-wrapper">
+                <div  class="top-header" id="top-header">
+                    <div class="search col-3 d-lg-block d-none" id="search">
+                        <form class="search-box" action="/" method="get">
+                          <button type="button" class="btn-search" tabindex="1"><img alt="Rechercher sur Le club des Juristes" width="18" height="18" src="/wp-content/themes/cdj-theme/dist/assets/magnifying_glass.svg?ver=05cb481c" /></button>
+                          <input name="s" type="text" class="input-search" placeholder="Rechercher...">
+                        </form>
+                    </div>
+                    <div class="back-button-pwa d-none" id="back-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="16" width="10" viewBox="0 0 320 512"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></svg>
+                    </div>
+                    <h1 class="hdr-logo col-lg-6 col-8">
+                        <!--<a class="hdr-logo-link" href="https://www.leclubdesjuristes.com" rel="home">Le Club des Juristes</a>-->
+                        <a class="hdr-logo-link" href="https://www.leclubdesjuristes.com" rel="home">
+                            <div>
+                                <img alt="Le club des juristes" width="300" height="74" src="/wp-content/themes/cdj-theme/dist/assets/logo-cdj2.svg?ver=1948c0fe" id="logo-img" />
+                                <span class="hdr-title d-none">L’actualité sous le prisme du droit</span>
+                            </div>
+                        </a>
+                    </h1>
+                    
+                                        <div class="cta col-3 d-lg-block d-none" id="header-cta">
+                        <a target="_blank" href="https://think-tank.leclubdesjuristes.com/" class="btn-primary">Le Think Tank<img width="17" height="10" alt="arrow" src="/wp-content/themes/cdj-theme/dist/assets/arrow.svg?ver=f54fa9b8" /></a>
+                    </div>
+                                    </div>
+                <nav id="nav-main" class="nav-main" role="navigation">
+                        <ul>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-40">
+                <a target="" href="https://www.leclubdesjuristes.com/">À la Une</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1226">
+                <a target="" href="https://www.leclubdesjuristes.com/justice/">Justice</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-270">
+                <a target="" href="https://www.leclubdesjuristes.com/economie/">Économie</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-271">
+                <a target="" href="https://www.leclubdesjuristes.com/politique/">Politique</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-272">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/">Société</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-48">
+                <a target="" href="https://www.leclubdesjuristes.com/international/">International</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-283">
+                <a target="" href="https://www.leclubdesjuristes.com/sport/">Sport</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-285">
+                <a target="" href="https://www.leclubdesjuristes.com/culture/">Culture</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1172">
+                <a target="" href="https://www.leclubdesjuristes.com/opinion/">Opinion</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-5324">
+                <a target="" href="/dossiers/">Dossiers</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-13908">
+                <a target="" href="https://www.leclubdesjuristes.com/series/">Séries</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11970">
+                <a target="" href="https://www.leclubdesjuristes.com/le-club-dans-les-echos/">Le Club dans Les Échos</a>
+
+                            </li>
+            </ul>
+                </nav><!-- #nav -->
+            </div>
+        
+        <nav id="nav-mobile" class="nav-mobile d-lg-none" role="navigation">
+                <ul>
+        
+            <li class="menu--home menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-11018">
+                <a target="" href="https://www.leclubdesjuristes.com/">
+
+                                                                                    <div class="menu-item--picto">
+                                                            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/home.svg?ver=62667369"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/home.svg?ver=62667369" alt="" width="32" height="32"></noscript>
+                                <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/home-active.svg?ver=96a46087"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/home-active.svg?ver=96a46087" alt="" width="32" height="32"></noscript>
+                                                    </div>
+                    
+                    Accueil
+                </a>
+
+                            </li>
+        
+            <li class="menu--clock menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11021">
+                <a target="" href="https://www.leclubdesjuristes.com/en-bref/">
+
+                                                                                    <div class="menu-item--picto">
+                                                            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/clock.svg?ver=8102af42"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/clock.svg?ver=8102af42" alt="" width="32" height="32"></noscript>
+                                <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/clock-active.svg?ver=ed6c7e08"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/clock-active.svg?ver=ed6c7e08" alt="" width="32" height="32"></noscript>
+                                                    </div>
+                    
+                    En bref
+                </a>
+
+                            </li>
+        
+            <li class="menu--mail menu-item menu-item-type-post_type menu-item-object-page menu-item-11020">
+                <a target="" href="https://www.leclubdesjuristes.com/newsletter/">
+
+                                                                                    <div class="menu-item--picto">
+                                                            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/mail.svg?ver=2265fd7f"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/mail.svg?ver=2265fd7f" alt="" width="32" height="32"></noscript>
+                                <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/mail-active.svg?ver=6895a71f"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/mail-active.svg?ver=6895a71f" alt="" width="32" height="32"></noscript>
+                                                    </div>
+                    
+                    Newsletter
+                </a>
+
+                            </li>
+        
+            <li class="menu--mic menu-item menu-item-type-post_type menu-item-object-page menu-item-11023">
+                <a target="" href="https://www.leclubdesjuristes.com/podcasts/quid-juris/">
+
+                                                                                    <div class="menu-item--picto">
+                                                            <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/mic.svg?ver=4ab705ab"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/mic.svg?ver=4ab705ab" alt="" width="32" height="32"></noscript>
+                                <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" alt="" width="32" height="32" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/mic-active.svg?ver=4fcd45b8"><noscript><img src="/wp-content/themes/cdj-theme/dist/assets/mic-active.svg?ver=4fcd45b8" alt="" width="32" height="32"></noscript>
+                                                    </div>
+                    
+                    Podcasts
+                </a>
+
+                            </li>
+                <li>
+            <button class="d-lg-none mobile-menu-btn" id="openNav" aria-label="Ouvrir le menu">
+                <img width="32" height="32" alt="Menu Image" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3C/svg%3E" data-lazy-src="/wp-content/themes/cdj-theme/dist/assets/menu_mobile.svg?ver=9ac0c609" /><noscript><img width="32" height="32" alt="Menu Image" src="/wp-content/themes/cdj-theme/dist/assets/menu_mobile.svg?ver=9ac0c609" /></noscript>
+                Menu
+            </button>
+
+            <button href="javascript:void(0)" class="closebtn mobile-menu-btn" id="closeNav">
+                <span>&times;</span>
+                Menu
+            </button>
+        </li>
+    </ul>
+        </nav>
+    </header>
+
+    <div  id="sideNav" class="sidenav d-lg-none d-block">
+        <form action="/" method="get">
+            <div class="search-box">
+              <button class="btn-search"><img alt="Rechercher sur Le club des Juristes" width="18" height="18" src="/wp-content/themes/cdj-theme/dist/assets/magnifying_glass.svg?ver=05cb481c" /></button>
+              <input name="s" type="text" class="input-search" placeholder="Rechercher...">
+        </div>
+        </form>
+        <nav id="nav-main" class="mobile-nav" role="navigation">
+                <ul>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-40">
+                <a target="" href="https://www.leclubdesjuristes.com/">À la Une</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1226">
+                <a target="" href="https://www.leclubdesjuristes.com/justice/">Justice</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-270">
+                <a target="" href="https://www.leclubdesjuristes.com/economie/">Économie</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-271">
+                <a target="" href="https://www.leclubdesjuristes.com/politique/">Politique</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-272">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/">Société</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-48">
+                <a target="" href="https://www.leclubdesjuristes.com/international/">International</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-283">
+                <a target="" href="https://www.leclubdesjuristes.com/sport/">Sport</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-285">
+                <a target="" href="https://www.leclubdesjuristes.com/culture/">Culture</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1172">
+                <a target="" href="https://www.leclubdesjuristes.com/opinion/">Opinion</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-5324">
+                <a target="" href="/dossiers/">Dossiers</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-13908">
+                <a target="" href="https://www.leclubdesjuristes.com/series/">Séries</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11970">
+                <a target="" href="https://www.leclubdesjuristes.com/le-club-dans-les-echos/">Le Club dans Les Échos</a>
+
+                            </li>
+            </ul>
+        </nav>
+        
+                
+        <a target="_blank" href="https://think-tank.leclubdesjuristes.com/" class="btn-primary thinktank-btn">Le Think Tank<img width="17" height="10" alt="arrow" src="/wp-content/themes/cdj-theme/dist/assets/arrow.svg?ver=f54fa9b8" /></a>
+        
+    </div>
+    
+    
+        <div  class="content-wrapper container-xxl">
+    <div  class="row">
+        <article  class="col post-type-post" id="post-4763">
+            <section class="article-content">
+                
+                <div class="intro">
+                    <div class="subtitle">Planète</div>
+                    <h1 class="article-h1">Agriculture et changement climatique : l’impossible transition ?</h1>
+                    <p class="extract">Un rapport du Haut Conseil pour le Climat (HCC) souligne la nécessité d'une transformation majeure du secteur agricole pour faire face aux défis climatiques mais aussi à la faiblesse des revenus, à la concurrence déloyale et aux contraintes administratives croissantes.</p>
+                    <div class="blog-author">
+                    
+                        <img class="author-pic" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" data-lazy-src="https://secure.gravatar.com/avatar/c518beb847ff1b8234955e4f4e9a7c7a484121d0b07176bd3caf3b493a2a1be3?s=150&#038;d=mm&#038;r=g"><noscript><img class="author-pic" src="https://secure.gravatar.com/avatar/c518beb847ff1b8234955e4f4e9a7c7a484121d0b07176bd3caf3b493a2a1be3?s=150&d=mm&r=g"></noscript>
+                                                <span class="writer">Par </span>
+                        <a href="/auteurs/martatorreschaub/" class="name"> Marta Torre-Schaub </a>
+                                            </div>
+
+                    <p class="date">
+                        Publié le <time datetime="2024-02-12">12 février 2024 à 11:44</time>
+                         | Modifié le <time datetime="2024-02-12">12 février 2024 à 11:44</time>                    </p>
+                </div>
+                
+                <div class="content">
+                    <div class="sidebar col-1" id="sidebar">
+                        <a class="action-link" href="/cdn-cgi/l/email-protection#231c505641494640571e62034f4a51460319036244514a40564f5756514603465703404b424d44464e464d5703404f4a4e42574a5256460319034fc1a3ba4a4e534c50504a414f46035751424d504a574a4c4d031c05414c475a1e62034f4a5146034a404a0319034b57575350190c0c5454540d4f46404f56414746504956514a505746500d404c4e0c504c404a4657460c534f424d4657460c4244514a40564f575651460e46570e404b424d44464e464d570e404f4a4e42574a5256460e4f4a4e534c50504a414f460e5751424d504a574a4c4d0e171415100c">
+                            <img width="25" height="17" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/icon-enveloppe.svg" />
+                        </a>
+                        
+                        <button id="display_social_links" class="action-link">
+                            <img width="23" height="18" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/icon-share.svg" />
+                        </button> 
+                        <div id="social_sharer_hidden_links">
+                                                            <a href="https://x.com/intent/tweet?url=https://www.leclubdesjuristes.com/societe/planete/agriculture-et-changement-climatique-limpossible-transition-4763/" rel="noopener nofollow" target="_blank" class="action-link">
+                                    <img width="512" height="512" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/x-twitter.svg" />
+                                </a>
+                                                            <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.leclubdesjuristes.com/societe/planete/agriculture-et-changement-climatique-limpossible-transition-4763/" rel="noopener nofollow" target="_blank" class="action-link">
+                                    <img width="12" height="12" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/linkedin.svg" />
+                                </a>
+                                                            <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.leclubdesjuristes.com/societe/planete/agriculture-et-changement-climatique-limpossible-transition-4763/" rel="noopener nofollow" target="_blank" class="action-link">
+                                    <img width="7" height="13" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/facebook.svg" />
+                                </a>
+                                                    </div>
+                        
+                        <a id="copy_article_link" href="#" class="action-link">
+                            <img width="21" height="19" class="icon" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/icon-link.svg" />
+                        </a>
+                    </div>
+                    
+                    <div class="body col">
+                                                                
+                                                                                                                                                                <figure class="media-image w-100 head-image-article">
+            <picture>
+                <source class="media-mobile" type="image/webp" media="(max-width: 992px)" srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-375x234.375-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-750x468.75-c-default.webp 2x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-1125x703.125-c-default.webp 3x">
+                                    <source type="image/webp" srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-805x510-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-1610x1020-c-default.webp 2x"/>
+                    <img fetchpriority="high" class="" alt="" src="https://www.leclubdesjuristes.com/wp-content/uploads/2024/02/shutterstock_2067199088-scaled-805x510-c-default.jpg" height="510" width="805">
+                            </picture>
+                    </figure>
+    
+                        
+
+                        <div class="article-body">
+                            
+<p class="wp-block-paragraph"><strong>Par Marta Torre-Schaub, Directrice de recherches CNRS à l’ISJPS, Université Paris 1 Panthéon-Sorbonne</strong></p>
+
+
+
+<h2 class="wp-block-heading" id="h-pourquoi-le-haut-conseil-pour-le-climat-a-t-il-juge-necessaire-de-se-pencher-sur-le-secteur-alimentaire-et-agricole">Pourquoi le Haut Conseil pour le Climat a-t-il jugé nécessaire de se pencher sur le secteur alimentaire et agricole ?</h2>
+
+
+
+<p class="wp-block-paragraph">Le changement climatique impacte directement l&rsquo;agriculture par des pertes de productivité qui, elles-mêmes, se répercutent sur l&rsquo;ensemble du système alimentaire. Et, en même temps, les gaz à effet de serre (GES) émis par l’ensemble du système alimentaire représentent une part significative de l&#8217;empreinte carbone de la France. La production agricole est exposée à une augmentation des dommages causés par le réchauffement climatique, présentant des risques élevés tant pour les agriculteurs que pour les consommateurs. Par ailleurs, l&rsquo;alimentation constitue 22 % de l&#8217;empreinte carbone des Français, et les émissions qu&rsquo;elle génère diminuent de manière insuffisante par rapport aux objectifs climatiques.</p>
+
+
+
+<p class="wp-block-paragraph">Dans un contexte déjà très fragilisé du secteur, accélérer la réduction des émissions de l&rsquo;alimentation et de la production agricole, tout en préservant l&rsquo;avenir des professionnels et des consommateurs, nécessite d&rsquo;intervenir sur l&rsquo;ensemble du système alimentaire. Selon le Haut Conseil, la structure actuelle des systèmes agricoles et agro-industriels ne facilite pas les changements de pratiques et freine l&rsquo;adoption de processus agricoles et alimentaires à faible émission de carbone. Mais, insiste le Haut Conseil, ces obstacles peuvent être surmontés par des modifications profondes dans les systèmes agro-alimentaires.</p>
+
+
+
+<p class="wp-block-paragraph">Le « réarmement » du secteur ne peut provenir d’un recul des préoccupations environnementales mais plutôt d’une refondation de la profession et du système agroalimentaire dans son ensemble. A condition, bien sûr, que l’Etat remplisse son rôle de planificateur écologique et social dans une stratégie à long terme, afin d’accompagner un secteur qui souffre et qui est pourtant indispensable à notre souveraineté.</p>
+
+
+
+<h2 class="wp-block-heading" id="h-la-prise-en-compte-du-risque-climatique-dans-le-secteur-agricole-est-donc-une-necessite">La prise en compte du risque climatique dans le secteur agricole est donc une nécessité ?</h2>
+
+
+
+<p class="wp-block-paragraph">L’agriculture est confrontée à un ensemble de risques dont celui du réchauffement climatique. Ces risques exercent une pression sur l’économie du secteur mais aussi sur l’ensemble de notre système alimentaire. Or, ces périls sont aujourd’hui négligés. En tous cas, ils ne sont pas traités à la hauteur de la menace qu’ils supposent. Qu’il s’agisse des risques qui pèsent sur les récoltes, sur la chaine alimentaire et les ressources naturelles ou qu’il s’agisse des risques financiers et géopolitiques, le changement climatique fragilise encore plus un secteur qui exprime son mal-être depuis des décennies.</p>
+
+
+
+<p class="wp-block-paragraph">Dans la perspective de la neutralité carbone de la France en 2050, le système alimentaire doit relever un triple défi climatique, rappelle le Haut Conseil. Il doit d&rsquo;abord réduire au maximum les émissions de GES qu&rsquo;il engendre, augmenter le stockage de carbone dans les sols agricoles et se préparer à un climat plus chaud de +2 °C à court terme et possiblement de +4 °C à long terme. D’où la nécessité d&rsquo;une profonde transformation qui requiert une stratégie et une politique économique au long cours. C’est cette vision systémique et de long terme que propose le Haut Conseil pour préserver à la fois notre souveraineté alimentaire et nos valeurs sociales et environnementales. En clair : une agriculture durable et résiliente plutôt qu’une régression des standards environnementaux et sociaux.</p>
+
+
+
+<h2 class="wp-block-heading" id="h-concretement-que-propose-le-haut-conseil-pour-le-climat">Concrètement, que propose le Haut conseil pour le climat ?</h2>
+
+
+
+<p class="wp-block-paragraph">Le HCC souligne la nécessité de coordonner les politiques agricoles, alimentaires, climatiques, environnementales et de santé publique pour maximiser les synergies, protéger les agriculteurs des dommages causés par le dérèglement climatique, minimiser les coûts de la transition écologique et réduire les risques économiques pour l’ensemble des acteurs du système alimentaire, tout en garantissant l&rsquo;accès à une alimentation durable et saine pour tous. Il rappelle, en outre, l&rsquo;importance d&rsquo;accompagner le secteur tout au long de ce processus de transformation.</p>
+
+
+
+<p class="wp-block-paragraph">Les recommandations visent à orienter le soutien vers les pratiques les moins émettrices et à développer une offre alimentaire bas carbone, dans une dynamique de transition juste. Plusieurs leviers sont ainsi identifiés, notamment en proposant que la France défende, au sein de la réforme de la Politique agricole commune de l&rsquo;Union Européenne de 2028, la réduction des émissions du secteur agricole par au moins un facteur deux d&rsquo;ici à 2050. Il suggère également d&rsquo;améliorer l&rsquo;architecture de l&rsquo;action publique, en réduisant la dépendance aux puits de carbone forestiers et en privilégiant le stockage de ce dernier dans les sols agricoles et la biomasse. Le renforcement des politiques publiques en faveur de la transition, la revalorisation des revenus des agriculteurs et des éleveurs, ainsi que l&rsquo;adaptation et le renforcement du volet environnemental dans la formation initiale et continue sont également privilégiés. Cependant, le HCC souligne la nécessité d&rsquo;évaluer ces outils en fonction de leurs coûts-bénéfices et de leurs antagonismes potentiels avec d&rsquo;autres dimensions, telles que le coût de l&rsquo;alimentation, la compétitivité des échanges, les conditions de travail, l&rsquo;eau, les sols, la biodiversité ou la santé des consommateurs.</p>
+
+
+
+<p class="wp-block-paragraph">S&rsquo;il demeure à la fois vigilant et prudent dans ses recommandations, le Haut Conseil n&rsquo;en ouvre pas moins un certain nombre de perspectives qui pourraient largement améliorer la situation actuelle. Il préconise ainsi une vision holistique de la question climatique, dans laquelle le secteur agricole joue un rôle essentiel. Le texte reprend certaines des recommandations déjà avancées dans ses précédents rapports. Par exemple, l&rsquo;intégration des enjeux climatiques dans le suivi et l&rsquo;évaluation des politiques alimentaires et agricoles. Il est ainsi proposé d&rsquo;améliorer les méthodes d&rsquo;inventaire et d&rsquo;estimation des facteurs d&rsquo;émission en France. Autre proposition : produire un inventaire régulier des vulnérabilités agricoles du territoire national. De même, le HCC souhaite que l&rsquo;Europe prenne davantage d&rsquo;initiatives à travers la réalisation d&rsquo;une « feuille de route climatique » de la Politique agricole commune.</p>
+
+
+
+<h2 class="wp-block-heading" id="h-apres-les-annonces-faites-par-le-premier-ministre-gabriel-attal-pour-calmer-la-colere-des-agriculteurs-les-recommandations-du-haut-conseil-risquent-elles-de-rester-lettre-morte">Après les annonces faites par le Premier Ministre, Gabriel Attal, pour calmer la colère des agriculteurs, les recommandations du Haut Conseil risquent-elles de rester lettre morte ?</h2>
+
+
+
+<p class="wp-block-paragraph">La question se pose en effet. Tout laisse craindre une régression sur de nombreux acquis environnementaux &#8211; dont la mise en pause du plan ecophyto, le renoncement aux jachères et la remise en question de l’expertise de la science concernant les dangers liés aux pesticides et fertilisants.</p>
+
+
+
+<p class="wp-block-paragraph">Les effets de ces mesures réduiront le rôle que jouent les sols agricoles dans la capture du carbone et autres gaz à effet de serre, contrairement à ce que préconise le HCC. De même, la biodiversité, indispensable à l’atténuation du changement climatique, à la résilience et au maintien de la production agricole, semble la grande oubliée des annonces gouvernementales. Dans ce sens, l’Office Français de la Biodiversité (OFB), qui permet de contrôler les pratiques liées à l’irrigation, à l’épandage, au maintien des chemins ruraux et au non-effondrement du vivant, risque de voir son rôle réduit. Or, le Haut Conseil proposait, au contraire, de renforcer la surveillance des vulnérabilités agricoles et de l’usage de terres. De même, la suppression de l’interdiction de la réimplantation des prairies fragilisera davantage le rôle que joue la biodiversité dans la lutte contre le dérèglement climatique. Bref, ces annonces risquent de neutraliser une grande partie des recommandations du Haut Conseil tout en mettant en danger les progrès environnementaux pour préserver les espèces et les écosystèmes. Comme le rappelle le Haut Conseil, ils sont pourtant l’un de nos meilleurs atouts pour réduire le stockage des gaz à effet de serre.</p>
+
+                        </div>
+
+                                            </div>
+                </div>
+            </section>
+            
+                            
+<div class="related-posts offset-lg-1 offset-0">
+    <div class="title">Dans la même rubrique</div>
+    <div class="posts-selection">
+    
+                
+        <div class="post-preview">
+            <div class="thumbnail-container col-lg-4 col-12">
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/crimes-sexuels-sur-mineurs-la-prescription-penale-bientot-releguee-au-passe-18251/">
+                                
+                                                                                                                                            <figure class="media-image post-thumbnail">
+            <picture>
+                <source class="media-mobile" type="image/webp" media="(max-width: 992px)" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-375x234.375-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-750x468.75-c-default.webp 2x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-1125x703.125-c-default.webp 3x">
+                                    <source type="image/webp" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-266x177-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-532x354-c-default.webp 2x"/>
+                    <img class="" alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20266%20177'%3E%3C/svg%3E" height="177" width="266" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-266x177-c-default.jpg"><noscript><img class="" alt="" src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/shutterstock_2226339599-266x177-c-default.jpg" height="177" width="266"></noscript>
+                            </picture>
+                    </figure>
+    
+                </a>
+            </div>
+            <div class="post-infos col-lg-8 col-12">
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/crimes-sexuels-sur-mineurs-la-prescription-penale-bientot-releguee-au-passe-18251/">
+                    <div class="post-title">Les jours comptés de la prescription de l’action publique des crimes sexuels sur mineurs ?</div>
+                </a>
+                <div class="post-meta">
+                    <span class="writer">par <a href="/auteurs/carolehardouinlegoff/" class="name">Carole Hardouin-Le Goff</a></span>                     <span class="separator">&verbar;</span>
+                    <div class="publish-date">4 novembre 2026</div>
+                </div>
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/crimes-sexuels-sur-mineurs-la-prescription-penale-bientot-releguee-au-passe-18251/" class="extract d-lg-block d-none">
+                    Ne plus jamais oublier, ne plus jamais laisser impuni : l’imprescriptibilité des crimes sexuels commis sur des mineurs gagne du terrain dans le débat législatif.…
+                </a>
+
+                            </div>
+        </div>
+                
+        <div class="post-preview">
+            <div class="thumbnail-container col-lg-4 col-12">
+                <a href="https://www.leclubdesjuristes.com/droit/climat-la-justice-australienne-impose-de-prendre-en-compte-les-emissions-indirectes-des-mines-de-charbon-18204/">
+                                
+                                                                                                                                            <figure class="media-image post-thumbnail">
+            <picture>
+                <source class="media-mobile" type="image/webp" media="(max-width: 992px)" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-375x234.375-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-750x468.75-c-default.webp 2x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-1125x703.125-c-default.webp 3x">
+                                    <source type="image/webp" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-266x177-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-532x354-c-default.webp 2x"/>
+                    <img class="" alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20266%20177'%3E%3C/svg%3E" height="177" width="266" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-266x177-c-default.jpg"><noscript><img class="" alt="" src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/11/Mount_Pleasant_South_Australia-266x177-c-default.jpg" height="177" width="266"></noscript>
+                            </picture>
+                    </figure>
+    
+                </a>
+            </div>
+            <div class="post-infos col-lg-8 col-12">
+                <a href="https://www.leclubdesjuristes.com/droit/climat-la-justice-australienne-impose-de-prendre-en-compte-les-emissions-indirectes-des-mines-de-charbon-18204/">
+                    <div class="post-title">Climat : la justice australienne impose de prendre en compte les émissions indirectes des mines de charbon</div>
+                </a>
+                <div class="post-meta">
+                    <span class="writer">par <a href="/auteurs/antoinetouzain/" class="name">Antoine Touzain</a></span> , <a href="/auteurs/alexandramcewan/" class="name">Alexandra McEwan</a>                    <span class="separator">&verbar;</span>
+                    <div class="publish-date">3 novembre 2026</div>
+                </div>
+                <a href="https://www.leclubdesjuristes.com/droit/climat-la-justice-australienne-impose-de-prendre-en-compte-les-emissions-indirectes-des-mines-de-charbon-18204/" class="extract d-lg-block d-none">
+                    Le 7 octobre 2026, la Haute Cour d’Australie a invalidé l’autorisation d’extension de la mine de Mount Pleasant, faute pour l’autorité compétente d’avoir envisagé des…
+                </a>
+
+                            </div>
+        </div>
+                
+        <div class="post-preview">
+            <div class="thumbnail-container col-lg-4 col-12">
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/lattentat-de-trappes-quelle-place-pour-le-racisme-dans-le-terrorisme-18125/">
+                                
+                                                                                                                                            <figure class="media-image post-thumbnail">
+            <picture>
+                <source class="media-mobile" type="image/webp" media="(max-width: 992px)" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-375x234.375-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-750x468.75-c-default.webp 2x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-1125x703.125-c-default.webp 3x">
+                                    <source type="image/webp" data-lazy-srcset="https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-266x177-c-default.webp 1x, https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-532x354-c-default.webp 2x"/>
+                    <img class="" alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20266%20177'%3E%3C/svg%3E" height="177" width="266" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-266x177-c-default.jpg"><noscript><img class="" alt="" src="https://www.leclubdesjuristes.com/wp-content/uploads/2026/10/shutterstock_2547912557-266x177-c-default.jpg" height="177" width="266"></noscript>
+                            </picture>
+                    </figure>
+    
+                </a>
+            </div>
+            <div class="post-infos col-lg-8 col-12">
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/lattentat-de-trappes-quelle-place-pour-le-racisme-dans-le-terrorisme-18125/">
+                    <div class="post-title">L’attentat de Trappes &#8211; Quelle place pour le racisme dans le terrorisme ?</div>
+                </a>
+                <div class="post-meta">
+                    <span class="writer">par <a href="/auteurs/yvesmayaud/" class="name">Yves Mayaud</a></span>                     <span class="separator">&verbar;</span>
+                    <div class="publish-date">29 octobre 2026</div>
+                </div>
+                <a href="https://www.leclubdesjuristes.com/societe/droit-et-justice/lattentat-de-trappes-quelle-place-pour-le-racisme-dans-le-terrorisme-18125/" class="extract d-lg-block d-none">
+                    L’attentat de Trappes pose une question délicate : quelle place le droit pénal accorde-t-il au mobile raciste lorsqu’un acte relève du terrorisme ? Si le…
+                </a>
+
+                            </div>
+        </div>
+            </div>
+</div>
+                        
+        </article>
+        
+        
+        <div  class="col-lg-3 col-12 right_col order-3">
+
+        <div class="links">
+                    <div class="link-card">
+                <div class="icon-container">
+                    <a target="" aria-label="Podcasts" href="https://www.leclubdesjuristes.com/podcasts/quid-juris/">
+                        <img width="20" height="36" alt="Podcasts" src="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/icon3.svg" class="icon" />
+                    </a>
+                </div>
+                <div class="content">
+                    <a target="" aria-label="Podcasts" href="https://www.leclubdesjuristes.com/podcasts/quid-juris/">
+                        <div class="link-card-title">Podcasts</div>
+                    </a>
+                    <a target="" aria-label="Podcasts" href="https://www.leclubdesjuristes.com/podcasts/quid-juris/">
+                        <p class="d-lg-block d-none">Découvrez les podcasts du Club des juristes</p>
+                    </a>
+                </div>
+            </div>
+                    <div class="link-card">
+                <div class="icon-container">
+                    <a target="" aria-label="Newsletter" href="https://www.leclubdesjuristes.com/newsletter/">
+                        <img width="25" height="25" alt="Newsletter" src="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/icon1.svg" class="icon" />
+                    </a>
+                </div>
+                <div class="content">
+                    <a target="" aria-label="Newsletter" href="https://www.leclubdesjuristes.com/newsletter/">
+                        <div class="link-card-title">Newsletter</div>
+                    </a>
+                    <a target="" aria-label="Newsletter" href="https://www.leclubdesjuristes.com/newsletter/">
+                        <p class="d-lg-block d-none">Inscrivez-vous à notre newsletter hebdomadaire</p>
+                    </a>
+                </div>
+            </div>
+                    <div class="link-card">
+                <div class="icon-container">
+                    <a target="_blank" aria-label="Vidéos" href="https://www.youtube.com/@LeClubdesjuristesTV">
+                        <img width="26" height="26" alt="Vidéos" src="https://www.leclubdesjuristes.com/wp-content/uploads/2023/10/icon2.svg" class="icon" />
+                    </a>
+                </div>
+                <div class="content">
+                    <a target="_blank" aria-label="Vidéos" href="https://www.youtube.com/@LeClubdesjuristesTV">
+                        <div class="link-card-title">Vidéos</div>
+                    </a>
+                    <a target="_blank" aria-label="Vidéos" href="https://www.youtube.com/@LeClubdesjuristesTV">
+                        <p class="d-lg-block d-none">Découvrez l'ensemble de nos vidéos</p>
+                    </a>
+                </div>
+            </div>
+            </div>
+
+    <div class="sticky-reader">
+                <div class="most-read en-bref">
+            <div class="title">En bref</div>
+            <div class="selection pt-3 pt-lg-0">
+                                <div class="row g-2 flex-nowrap flex-lg-wrap mx-0">
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    24/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/cedh-le-refoulement-des-migrants-est-autorise-si-leurs-deplacements-sont-instrumentalises-18637/" class="article-preview d-block">
+                                    CEDH : le refoulement des migrants est autorisé si leurs déplacements sont  « instrumentalisés »
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    24/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/mort-de-nahel-merzouk-la-cour-dappel-de-versailles-ordonne-un-proces-pour-meurtre-a-lencontre-du-policier-18588/" class="article-preview d-block">
+                                    Mort de Nahel : la cour d’appel de Versailles ordonne un procès pour meurtre à l’encontre du policier
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    23/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/deplacements-danne-hidalgo-en-nouvelle-caledonie-et-en-polynesie-francaise-le-pnf-classe-les-enquetes-sans-suite-18586/" class="article-preview d-block">
+                                    Déplacements d’Anne Hidalgo en Nouvelle-Calédonie et en Polynésie française : le PNF classe les enquêtes sans suite
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    23/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/placement-en-garde-a-vue-et-perquisition-du-domicile-du-militant-cedric-herrou-18577/" class="article-preview d-block">
+                                    Placement en garde à vue et perquisition du domicile du militant Cédric Herrou
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    23/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/istanbul-les-manifestants-denoncent-la-mise-sous-tutelle-des-medias-dopposition-par-letat-18563/" class="article-preview d-block">
+                                    Istanbul : les manifestants dénoncent la mise sous tutelle des médias d’opposition par l’État
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                    <div class="en_bref_box pb-lg-2">
+                        <div class="row">
+                            <div class="publish-date col-lg-auto">
+                                                                    <span>
+                                    23/11
+                                    </span>
+                                                            </div>
+                            <div  class="article-title col">
+                                <a href="https://www.leclubdesjuristes.com/en-bref/lyon-ouverture-du-proces-de-la-duchere-18559/" class="article-preview d-block">
+                                    Lyon : ouverture du procès de la  « Duchère »
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                                </div>
+            </div>
+            <a class="voir-plus" href="https://www.leclubdesjuristes.com/en-bref/">Voir plus d'articles</a>
+        </div>
+        
+                
+                                <div class="most-read top-read">
+                <div class="title border-bottom-0 border-lg-bottom pb-0 mb-0">Les plus lus</div>
+                <div class="selection">
+                                        <div class="article-preview me-3 me-lg-0 p-3 px-lg-0">
+                        <a href="https://www.leclubdesjuristes.com/droit/les-leviers-de-pouvoir-democrate-pour-changer-la-politique-americaine-apres-les-elections-de-mi-mandat-18369/" class="article-title">Les leviers de pouvoir démocrate pour changer la politique américaine après les élections de mi-mandat</a>
+                    </div>
+                                        <div class="article-preview me-3 me-lg-0 p-3 px-lg-0">
+                        <a href="https://www.leclubdesjuristes.com/serie/un-president-francais-pourrait-il-bannir-certains-medias-de-lelysee-18396/" class="article-title">Un président français pourrait-il bannir certains médias de l&rsquo;Élysée ?</a>
+                    </div>
+                                        <div class="article-preview me-3 me-lg-0 p-3 px-lg-0">
+                        <a href="https://www.leclubdesjuristes.com/droit/travailleurs-de-plateformes-ce-que-la-transposition-peut-changer-18360/" class="article-title">Travailleurs de plateformes : ce que la transposition peut changer</a>
+                    </div>
+                                        <div class="article-preview me-3 me-lg-0 p-3 px-lg-0">
+                        <a href="https://www.leclubdesjuristes.com/justice/une-presomption-de-legitime-defense-pour-les-forces-de-lordre-ou-de-la-version-institutionnelle-des-violences-policieres-18565/" class="article-title">Une présomption de légitime défense pour les forces de l’ordre, ou de la version « institutionnelle » des violences policières </a>
+                    </div>
+                                    </div>
+            </div>
+            </div>
+</div>   
+        </div>
+        
+        <nav id="breadcrumbs" class="breadcrumbs"><span><span><a href="https://www.leclubdesjuristes.com/">Accueil</a></span> / <span><a href="https://www.leclubdesjuristes.com/societe/">Société</a></span> / <span><a href="https://www.leclubdesjuristes.com/societe/planete/">Planète</a></span> / <span class="breadcrumb_last" aria-current="page">Agriculture et changement climatique : l’impossible transition ?</span></span></nav>
+        
+    </div><!-- /content-wrapper -->
+    
+        
+    
+            <footer data-wpr-lazyrender="1" class="custom-footer">
+            <div  class="container-xxl">
+                <div  class="top-footer">
+    <div class="col-lg-3 col-12">
+        <div class="hdr-logo">
+        
+        
+                        <a class="hdr-logo-link" href="https://www.leclubdesjuristes.com" rel="home"><img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20114%2094'%3E%3C/svg%3E" alt="Le club des juristes" width="114" height="94" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/logo-cdj2.svg" /><noscript><img src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/logo-cdj2.svg" alt="Le club des juristes" width="114" height="94" /></noscript><span class="hdr-title d-none">L’actualité sous <br />le prisme du droit</span></a>
+        </div>
+    </div>
+    <div class="footer-nav">
+        <div class="primary-nav">
+                <ul>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-220">
+                <a target="" href="https://www.leclubdesjuristes.com/auteurs/">Auteurs</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-342">
+                <a target="" href="https://www.leclubdesjuristes.com/colloque/">Colloque</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-343">
+                <a target="" href="https://www.leclubdesjuristes.com/culture/">Culture</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-344">
+                <a target="" href="https://www.leclubdesjuristes.com/economie/">Économie</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-345">
+                <a target="" href="https://www.leclubdesjuristes.com/international/">International</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-346">
+                <a target="" href="https://www.leclubdesjuristes.com/jurispeople/">Jurispeople</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-347">
+                <a target="" href="https://www.leclubdesjuristes.com/opinion/">Opinion</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-348">
+                <a target="" href="https://www.leclubdesjuristes.com/politique/">Politique</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-349">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/">Société</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-350">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/droit-et-justice/">Droit et justice</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-351">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/planete/">Planète</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-352">
+                <a target="" href="https://www.leclubdesjuristes.com/societe/sante/">Santé</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-taxonomy menu-item-object-category menu-item-353">
+                <a target="" href="https://www.leclubdesjuristes.com/sport/">Sport</a>
+
+                            </li>
+            </ul>
+        </div>
+        <div class="secondary-nav">
+                <ul>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-7803">
+                <a target="" href="https://www.leclubdesjuristes.com/newsletter/">Newsletter</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-341">
+                <a target="" href="https://www.leclubdesjuristes.com/glossaire/">Glossaire</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-217">
+                <a target="" href="https://www.youtube.com/channel/UC4mSyKD3keQzU7fYbaN4LAw">Vidéos</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-218">
+                <a target="" href="#">Podcast</a>
+
+                            </li>
+            </ul>
+        </div>
+    </div>
+    <div class="col-lg-3 col-12">
+        <div class="socials">
+                            <a target="_blank" rel="nofollow" href="https://twitter.com/clubdesjuristes" class="social-link">
+                    <img alt="Le club des juristes sur Twitter / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/x-twitter.svg" class="icon" />
+                </a>
+                                        <a target="_blank" rel="nofollow" href="https://www.facebook.com/Le-Club-des-juristes-335861139931563/" class="social-link">
+                    <img alt="Le club des juristes sur Facebook / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/facebook.svg" class="icon" />
+                </a>
+                                        <a target="_blank" rel="nofollow" href="https://www.youtube.com/channel/UC4mSyKD3keQzU7fYbaN4LAw" class="social-link">
+                    <img alt="Le club des juristes sur Youtube / X" width="17" height="17" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2017%2017'%3E%3C/svg%3E" class="icon" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/youtube.svg" /><noscript><img alt="Le club des juristes sur Youtube / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/youtube.svg" class="icon" /></noscript>
+                </a>
+                                        <a target="_blank" rel="nofollow" href="https://www.instagram.com/leclubdesjuristes" class="social-link">
+                    <img alt="Le club des juristes sur Instagram / X" width="17" height="17" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2017%2017'%3E%3C/svg%3E" class="icon" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/instagram.svg" /><noscript><img alt="Le club des juristes sur Instagram / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/instagram.svg" class="icon" /></noscript>
+                </a>
+                                        <a target="_blank" rel="nofollow" href="https://www.tiktok.com/@leclubdesjuristes" class="social-link">
+                    <img alt="Le club des juristes sur TikTok / X" width="17" height="17" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2017%2017'%3E%3C/svg%3E" class="icon" data-lazy-src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/tiktok.svg" /><noscript><img alt="Le club des juristes sur TikTok / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/tiktok.svg" class="icon" /></noscript>
+                </a>
+                                        <a target="_blank" rel="nofollow" href="https://www.linkedin.com/company/le-club-des-juristes" class="social-link">
+                    <img alt="Le club des juristes sur LinkedIn / X" width="17" height="17" src="https://www.leclubdesjuristes.com/wp-content/themes/cdj-theme/src/assets/linkedin.svg" class="icon" />
+                </a>
+                    </div>
+    </div>
+</div>
+
+<div  class="sub-footer">
+        <ul>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-211">
+                <a target="" href="https://think-tank.leclubdesjuristes.com/">Le Think Tank</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-7159">
+                <a target="" href="https://www.leclubdesjuristes.com/charte-editoriale/">Charte éditoriale</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-340">
+                <a target="" href="https://www.leclubdesjuristes.com/mentions-legales/">Mentions Légales</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-339">
+                <a target="" href="https://www.leclubdesjuristes.com/politique-de-confidentialite/">Politique de confidentialité</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-1151">
+                <a target="" href="https://www.leclubdesjuristes.com/#cookies">Cookies</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-post_type menu-item-object-page menu-item-11270">
+                <a target="" href="https://www.leclubdesjuristes.com/accessibilite/">Accessibilité : non conforme</a>
+
+                            </li>
+                    <li class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-215">
+                <a target="" href="#">Plan du site</a>
+
+                            </li>
+            </ul>
+</div>
+            </div>
+        </footer>
+        <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/cdj-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https://www.leclubdesjuristes.com","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script type="text/rocketlazyloadscript" id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script id="rocket_lazyload_css-js-extra">
+var rocket_lazyload_css_data = {"threshold":"300"};
+//# sourceURL=rocket_lazyload_css-js-extra
+</script>
+<script id="rocket_lazyload_css-js-after">
+!function o(n,a,c){function l(t,e){if(!a[t]){if(!n[t]){var r="function"==typeof require&&require;if(!e&&r)return r(t,!0);if(u)return u(t,!0);throw(e=new Error("Cannot find module '"+t+"'")).code="MODULE_NOT_FOUND",e}r=a[t]={exports:{}},n[t][0].call(r.exports,function(e){return l(n[t][1][e]||e)},r,r.exports,o,n,a,c)}return a[t].exports}for(var u="function"==typeof require&&require,e=0;e<c.length;e++)l(c[e]);return l}({1:[function(e,t,r){{let r="undefined"==typeof rocket_pairs?[]:rocket_pairs,o=(("undefined"==typeof rocket_excluded_pairs?[]:rocket_excluded_pairs).map(t=>{var e=t.selector;document.querySelectorAll(e).forEach(e=>{e.setAttribute("data-rocket-lazy-bg-"+t.hash,"excluded")})}),document.querySelector("#wpr-lazyload-bg-container"));var a=rocket_lazyload_css_data.threshold||300;let n=new IntersectionObserver(e=>{e.forEach(t=>{t.isIntersecting&&r.filter(e=>t.target.matches(e.selector)).map(t=>{var e;t&&((e=document.createElement("style")).textContent=t.style,o.insertAdjacentElement("afterend",e),t.elements.forEach(e=>{n.unobserve(e),e.setAttribute("data-rocket-lazy-bg-"+t.hash,"loaded")}))})})},{rootMargin:a+"px"});function c(){0<(0<arguments.length&&void 0!==arguments[0]?arguments[0]:[]).length&&r.forEach(t=>{try{document.querySelectorAll(t.selector).forEach(e=>{"loaded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&"excluded"!==e.getAttribute("data-rocket-lazy-bg-"+t.hash)&&(n.observe(e),(t.elements||=[]).push(e))})}catch(e){console.error(e)}})}c(),(()=>{let r=window.MutationObserver;return function(e,t){if(e&&1===e.nodeType)return(t=new r(t)).observe(e,{attributes:!0,childList:!0,subtree:!0}),t}})()(document.querySelector("body"),c)}},{}]},{},[1]);
+//# sourceURL=rocket_lazyload_css-js-after
+</script>
+<script type="text/rocketlazyloadscript" data-wp-strategy="defer" defer id="progressier-js" data-rocket-src="https://progressier.app/Fu1LkmvafMRBAgDUhr8P/script.js?ver=1.0.0"></script>
+<script type="text/rocketlazyloadscript" id="glossary-off-screen-js" data-rocket-src="https://www.leclubdesjuristes.com/wp-content/plugins/glossary-by-codeat-premium/assets/js/off-screen.js?ver=2.3.17" data-rocket-defer defer></script>
+<div  hidden data-wpu-integrity="f91a0071eace31e2e06f4aee7d577c74"></div>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.leclubdesjuristes.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b0e5e69789457b8dee39128776344e","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->
